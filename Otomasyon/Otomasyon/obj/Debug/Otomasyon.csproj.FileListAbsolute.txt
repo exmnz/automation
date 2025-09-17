@@ -1,0 +1,14 @@
+C:\Users\Edip\source\repos\Otomasyon\Otomasyon\bin\Debug\Otomasyon.exe.config
+C:\Users\Edip\source\repos\Otomasyon\Otomasyon\bin\Debug\Otomasyon.exe
+C:\Users\Edip\source\repos\Otomasyon\Otomasyon\bin\Debug\Otomasyon.pdb
+C:\Users\Edip\source\repos\Otomasyon\Otomasyon\obj\Debug\Otomasyon.csproj.AssemblyReference.cache
+C:\Users\Edip\source\repos\Otomasyon\Otomasyon\obj\Debug\Otomasyon.Form1.resources
+C:\Users\Edip\source\repos\Otomasyon\Otomasyon\obj\Debug\Otomasyon.Properties.Resources.resources
+C:\Users\Edip\source\repos\Otomasyon\Otomasyon\obj\Debug\Otomasyon.csproj.GenerateResource.cache
+C:\Users\Edip\source\repos\Otomasyon\Otomasyon\obj\Debug\Otomasyon.csproj.CoreCompileInputs.cache
+C:\Users\Edip\source\repos\Otomasyon\Otomasyon\obj\Debug\Otomasyon.exe
+C:\Users\Edip\source\repos\Otomasyon\Otomasyon\obj\Debug\Otomasyon.pdb
+C:\Users\Edip\source\repos\Otomasyon\Otomasyon\obj\Debug\Otomasyon.Urunler.resources
+C:\Users\Edip\source\repos\Otomasyon\Otomasyon\obj\Debug\Otomasyon.PesinSatis.resources
+C:\Users\Edip\source\repos\Otomasyon\Otomasyon\obj\Debug\Otomasyon.LoginForm.resources
+C:\Users\Edip\source\repos\Otomasyon\Otomasyon\obj\Debug\Otomasyon.RegisterForm.resources
